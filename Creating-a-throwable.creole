@@ -1,0 +1,54 @@
+Go to the {{{throwables.yml}}} config and copy and paste this config template:
+
+{{{
+DRAVEN_AXE:
+    
+    # Usual stuff
+    material: IRON_SWORD
+    custom-model-data: 0
+    name: '&6Draven''s Axe'
+    lore:
+    - '&7Right click to throw.'
+    - ''
+    - '&cSpecial Ability'
+    - '&7This axe will bounce back to its'
+    - '&7thrower upon hitting an enemy.'
+
+    throwable-type: default_axe
+    
+    # Default stats
+    force: 1.0
+    damage: 9.0
+    cooldown: 3.0
+    cooldown-scope: THROWABLE_TYPE
+    keep-on-throw: false
+    
+    # Stats specific to throwable axes
+    bounce-back: true
+    loyalty: false
+}}}
+
+We're going to try to replicate Draven's throwable axes from League of Legends for that tutorial.
+
+== Basic item options
+The first few things you will need to specify are basic display options for any item. This include an item material (full list is available on the official spigot javadocs [[HERE|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html]]), a display name, an item lore and eventually a custom model data if you want your item to have a custom texture or model.
+
+The only mandatory option is the material, the other ones are entirely optional.
+
+== Specifying the throwable type
+The {{{throwable-type}}} option dictates how your item will behave. There are two throwable types by default in this plugin although you might be tempted to register more using its API. Here is the list
+| Throwable Type | Description |
+| {{{default_sword}}} | More info [[HERE|https://github.com/Indyuce/throwables/wiki/Throwables-Swords]] |
+| {{{default_axe}}} | More info [[HERE|https://github.com/Indyuce/throwables/wiki/Throwables-Axes]] |
+
+== Specifying basic throwable item options
+These options include the damage the throwable will deal to any target, the force with which the item will be throw (when set to 1.5, this increases the item initial velocity by 50%), the item cooldown and cooldown scope as well as an extra option that determines if the item is actually taken away from the player's inventory when it is being thrown. This acts similarily to when you are trying to fire an arrow with a bow when in creative: the arrow isn't taken off your inventory. Picking up the throwable has therefore no effect.
+
+Cooldowns are pretty weird because they have "scopes".
+| Scope | Description |
+| {{{player}}} | One cooldown for EVERY item. |
+| {{{throwable_type}}} | One cooldown for throwable swords/axes... The cooldown is shared by every item of the same throwable type. |
+| {{{item}}} | The cooldown is specific to the item you are throwing. You are therefore able to throw multiple items at once |
+
+=== Setting up other options, that are specific to the throwable type
+The most important option here is {{{bounce-back}}}, it's the option that makes the axe fly back to you whenever it hits an enemy. You can then pick it up back and throw it again just like in botlane.
