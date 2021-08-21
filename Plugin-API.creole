@@ -1,0 +1,24 @@
+== Hooking into Throwables
+{{{
+
+ThrowablesAPI api = new ThrowablesAPI(pluginInstance);
+
+}}}
+
+== Plugin Events
+| Custom Event | Description |
+| {{{PlayerThrowItemEvent}}} | Called when a player tries to throw an item stack. This event provides a {{{ThrowableHandler}}} |
+| {{{ThrownItemEvent}}} | This event is not cancellable! It's always called after PlayerThrowItemEvent and can be used to access the {{{ThrownItem}}} instance created when successfully throwing an item. |
+| {{{ThrowableHitEvent}}} | Called when a throwable hits an entity. Provides an instancef of {{{ThownItem}}} |
+| {{{ThrowableLandEvent}}} | Called when a throwable hits a block. Provides an instancef of {{{ThownItem}}} |
+
+== Checking if an item can be thrown
+{{{
+ThrowablesAPI#canBeThrown(ItemStack)
+}}}
+
+== Forcing a player to throw an item
+This will check if the item is on cooldown and will apply its cooldown if the item is thrown successfully. This method also calls a {{{PlayerThrowItemEvent}}} as well as a {{{ThrownItemEvent}}} just as decribed above. The equipment slot **MUST NOT BE NULL** and corresponds to the hand the player is using to throw the item.
+{{{
+ThrowablesAPI#throwItem(Player, ItemStack, EquipmentSlot)
+}}}
