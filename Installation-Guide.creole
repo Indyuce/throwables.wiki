@@ -3,6 +3,7 @@ Throwables uses resource packs to nicely display thrown items on invisible armor
 You will need to learn how to create 1.14+ custom models and how to bind custom models to items using the {{{CustomModelData}}} NBT tag that Throwables obviously supports.
 
 == Correction for throwable swords
+The important part is the "translation" part, which you can of course change as it stays a recommandation.
 {{{
 {
   "__comment": "Designed as a demo for Throwables",
@@ -20,6 +21,7 @@ You will need to learn how to create 1.14+ custom models and how to bind custom 
 }}}
 
 == Correction for throwable swords
+The important parts are the "rotation" and "translation" components.
 {{{
 {
   "__comment": "Designed as a demo for Throwables",
