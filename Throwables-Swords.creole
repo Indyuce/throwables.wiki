@@ -1,3 +1,8 @@
+== Description
+Players may throw swords like boomerangs by right clicking them. Swords fly to the cursor location until they hit one enemy and go stick in the ground.
+
+Just like throwable axes, players can pick them up by right clicking them. Using the {{{boomerang}}} item option, you can have the sword fly back to its target like the Loyalty trident enchantment.
+
 == Fully detailed config
 {{{
 THROWABLE_AXE:
