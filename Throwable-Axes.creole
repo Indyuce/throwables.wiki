@@ -23,4 +23,4 @@ THROWABLE_AXE:
 The following list 
 | Item Option | Possible values | Description |
 | {{{bounce-back}}} | true/false | The axe bounces back to its thrower when hitting an entity. |
-| {{{loyalty}}} | true/false | The axe is given back to the thrower when hitting an entity. |
+| {{{loyalty}}} | true/false | The axe is instantly given back to the thrower when hitting an entity. |
