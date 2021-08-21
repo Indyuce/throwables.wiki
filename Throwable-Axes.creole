@@ -1,7 +1,5 @@
-
-
-## Fully detailed config
-```
+== Fully detailed config
+{{{
 THROWABLE_AXE:
     
     # Usual stuff
@@ -19,5 +17,10 @@ THROWABLE_AXE:
     # Throwable specific stats
     bounce-back: false
     loyalty: false
-    
-```
+}}}
+
+== Special option list
+The following list 
+| Item Option | Possible values | Description |
+| {{{bounce-back}}} | true/false | The axe bounces back to its thrower when hitting an entity. |
+| {{{loyalty}}} | true/false | The axe is given back to the thrower when hitting an entity. |
