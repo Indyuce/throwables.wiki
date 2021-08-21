@@ -10,6 +10,8 @@ Thrown weapons also take into account the **hand (right/left) you used to throw 
 THROWABLE_AXE:
     
     # Usual stuff
+    material: IRON_AXE
+    custom-model-data: 0
     name: '&6Throwable Axe'
     lore:
     - '&7This is an awesome custom axe.'
