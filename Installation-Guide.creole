@@ -1,6 +1,6 @@
 Throwables uses resource packs to nicely display thrown items on invisible armor stands. By default, an item displayed on an entity head has a slight offset from the armor stand neck position, which makes the item rotation looks weird when not using any resource pack to correct for that offset.
 
-You will need to learn how to create 1.14+ custom models and how to bind custom models to items using the {{{CustomModelData}}} NBT tag that Throwables obviously supports.
+You will need to learn how to create 1.14+ custom models and how to bind custom models to items using the {{{CustomModelData}}} NBT tag that Throwables obviously supports. There are many tutorials available on YouTube and you **MUST** take a look at a few before installing Throwables.
 
 == Correction for throwable axes
 The important part is the "translation" part, which you can of course change as it stays a recommandation. The negative -4 translation makes it so that the axe center of mass matches the armor stand neck position. That way, when rotating the armor stand head around its neck, the axe looks like it's also rotating around its center of mass. It's the criteria that makes it look "natural".
