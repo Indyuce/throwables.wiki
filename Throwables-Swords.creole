@@ -8,6 +8,8 @@ Just like throwable axes, players can pick them up by right clicking them. Using
 THROWABLE_AXE:
     
     # Usual stuff
+    material: IRON_SWORD
+    custom-model-data: 0
     name: '&6Throwable Sword'
     lore:
     - '&7This is an awesome custom sword.'
