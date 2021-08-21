@@ -2,8 +2,8 @@ Throwables uses resource packs to nicely display thrown items on invisible armor
 
 You will need to learn how to create 1.14+ custom models and how to bind custom models to items using the {{{CustomModelData}}} NBT tag that Throwables obviously supports.
 
-== Correction for throwable swords
-The important part is the "translation" part, which you can of course change as it stays a recommandation.
+== Correction for throwable axes
+The important part is the "translation" part, which you can of course change as it stays a recommandation. The negative -4 translation makes it so that the axe center of mass matches the armor stand neck position. That way, when rotating the armor stand head around its neck, the axe looks like it's also rotating around its center of mass. It's the criteria that makes it look "natural".
 {{{
 {
   "__comment": "Designed as a demo for Throwables",
@@ -21,7 +21,7 @@ The important part is the "translation" part, which you can of course change as 
 }}}
 
 == Correction for throwable swords
-The important parts are the "rotation" and "translation" components.
+The important parts are the "rotation" and "translation" components. Same remark as before. In addition we're also rotating the sword so adapt its axis of rotation which makes it much easier to implement (no need to use tricky maths like rotation matrixes or quaternions).
 {{{
 {
   "__comment": "Designed as a demo for Throwables",
