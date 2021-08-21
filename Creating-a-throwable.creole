@@ -50,5 +50,5 @@ Cooldowns are pretty weird because they have "scopes".
 | {{{throwable_type}}} | One cooldown for throwable swords/axes... The cooldown is shared by every item of the same throwable type. |
 | {{{item}}} | The cooldown is specific to the item you are throwing. You are therefore able to throw multiple items at once |
 
-=== Setting up other options, that are specific to the throwable type
+== Setting up other options, that are specific to the throwable type
 The most important option here is {{{bounce-back}}}, it's the option that makes the axe fly back to you whenever it hits an enemy. You can then pick it up back and throw it again just like in botlane.
