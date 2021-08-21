@@ -22,6 +22,7 @@ DRAVEN_AXE:
     cooldown: 3.0
     cooldown-scope: THROWABLE_TYPE
     keep-on-throw: false
+    gravity: 1
     
     # Stats specific to throwable axes
     bounce-back: true
@@ -42,7 +43,9 @@ The {{{throwable-type}}} option dictates how your item will behave. There are tw
 | {{{default_axe}}} | More info [[HERE|https://github.com/Indyuce/throwables/wiki/Throwables-Axes]] |
 
 == Specifying basic throwable item options
-These options include the damage the throwable will deal to any target, the force with which the item will be throw (when set to 1.5, this increases the item initial velocity by 50%), the item cooldown and cooldown scope as well as an extra option that determines if the item is actually taken away from the player's inventory when it is being thrown. This acts similarily to when you are trying to fire an arrow with a bow when in creative: the arrow isn't taken off your inventory. Picking up the throwable has therefore no effect.
+These options include the damage the throwable will deal to any target, the force with which the item will be throw (when set to 1.5, this increases the item initial velocity by 50%), the item cooldown and cooldown scope as well as an extra option ({{{keep-on-throw}}}) that determines if the item is actually taken away from the player's inventory when it is being thrown. This acts similarily to when you are trying to fire an arrow with a bow when in creative: the arrow isn't taken off your inventory. Picking up the throwable has therefore no effect.
+
+The {{{gravity}}} option is a number which indicates how "heavy" your throwable is. When set to 2, gravity will be 2 times stronger for that item and it will fall twice faster to the ground.
 
 Cooldowns are pretty weird because they have "scopes".
 | Scope | Description |
