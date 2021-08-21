@@ -1,0 +1,21 @@
+Using this plugin, you don't have to use a config item to implement throwing items in your server. You can make it so vanilla items can be thrown too using a specific config option. Head to your {{{config.yml}}} and paste this config template:
+{{{
+
+# Default handlers for vanilla items. They
+# will be chosen if no handler is detected on an item
+default-handlers:
+
+  IRON_SWORD:
+    type: default_sword
+    cooldown: 4
+    damage: 4
+    boomerang: true
+
+  IRON_AXE:
+    type: default_axe
+    cooldown: 5
+    damage: 7
+
+}}}
+
+You have to create one config section for every item you want to be a throwable by default. You can configure these config sections as if you were creating a throwable in the {{{throwables.yml}}} config file, which means you can just follow this [TUTORIAL](https://github.com/Indyuce/throwables/wiki/Creating-a-throwable).
