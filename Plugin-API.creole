@@ -22,3 +22,34 @@ This will check if the item is on cooldown and will apply its cooldown if the it
 {{{
 ThrowablesAPI#throwItem(Player, ItemStack, EquipmentSlot)
 }}}
+
+== Custom armor stands
+Throwables uses invisible armor stands to handle thrown items. You can check if an armor stand is a custom armor stand using the following method (this essentially checks for a metadata with key "ThrowablesArmorStand").
+{{{
+ThrowablesAPI#isCustomArmorStand(ArmorStand)
+}}}
+
+== Player data
+Player data is used to save player cooldowns. This can be accessed using the following methods
+{{{
+PlayerData#get(Player)
+PlayerData#get(UUID)
+ThrowablesAPI#getPlayerData(Player)
+ThrowablesAPI#getPlayerData(UUID)
+}}}
+
+Player cooldowns can be entirely updated using the {{{CooldownMap}}} stored in the {{{PlayerData}}} instance. Using a cooldown map, you can reduce the remaining cooldown of any item using the following methods
+{{{
+
+// Get the cooldown map
+CooldownMap cooldownMap = playerData.getCooldowns();
+
+// Get the cooldown info
+CooldownInfo info1 = cooldownMap.getInfo("default_axe"); // THROWABLE_TYPE cooldown scope
+CooldownInfo info2 = cooldownMap.getInfo("player_cooldown"); // PLAYER cooldown scope
+
+// Manipulate cooldown
+info1.reduceFlat(seconds); // Reduces the cooldown by X seconds
+info1.reduceRemainingCooldown(.5); // Reduces by 50% the remaining cooldown
+info1.reduceInitialCooldown(.4); // Reduces by 40% of the initial cooldown
+}}}
