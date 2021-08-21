@@ -1,4 +1,4 @@
-Using this plugin, you don't have to use a config item to implement throwing items in your server. You can make it so vanilla items can be thrown too using a specific config option. Head to your {{{config.yml}}} and paste this config template:
+Using Throwables, you don't have to use a config item to implement throwing items in your server. You can make it so vanilla items can be thrown too using a specific config option. Head to your {{{config.yml}}} and paste this config template:
 {{{
 
 # Default handlers for vanilla items. They
