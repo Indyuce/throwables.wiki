@@ -21,7 +21,7 @@ The important part is the "translation" part, which you can of course change as 
 }}}
 
 == Correction for throwable swords
-The important parts are the "rotation" and "translation" components. Same remark as before. In addition we're also rotating the sword so adapt its axis of rotation which makes it much easier to implement (no need to use tricky maths like rotation matrixes or quaternions).
+The important parts are the "rotation" and "translation" components. Same remark as before. In addition we're also rotating the sword to adapt its axis of rotation which makes it much easier to implement (no need to use tricky maths like rotation matrixes or quaternions).
 {{{
 {
   "__comment": "Designed as a demo for Throwables",
