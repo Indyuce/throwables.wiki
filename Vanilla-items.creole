@@ -18,6 +18,6 @@ default-handlers:
 
 }}}
 
-You have to create one config section for every item you want to be a throwable by default. You can configure these config sections as if you were creating a throwable in the {{{throwables.yml}}} config file, which means you can just follow this [[Creating-a-throwable|TUTORIAL]].
+You have to create one config section for every item you want to be a throwable by default. You can configure these config sections as if you were creating a throwable in the {{{throwables.yml}}} config file, which means you can just follow this [[TUTORIAL|Creating a throwable]].
 
 If a player tries to throw an item generated using the {{{throwables.yml}}} config file, while the item material **already** has some config section associated to it in the {{{config.yml}}} config file, it will prioritize the info given by {{{throwables.yml}}}. Basically since the main config file defines default throwable items, it has lower priority.
