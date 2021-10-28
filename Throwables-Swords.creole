@@ -1,7 +1,11 @@
 == Description
 Players may throw swords like boomerangs by right clicking them. Swords fly to the cursor location until they hit one enemy and go stick in the ground.
 
+{{https://i.imgur.com/HyiqYv4.png|https://i.imgur.com/HyiqYv4.png}}
+
 Just like throwable axes, players can pick them up by right clicking them. Using the {{{boomerang}}} item option, you can have the sword fly back to its target like the Loyalty trident enchantment.
+
+{{https://i.imgur.com/oP9t4SQ.gif|https://i.imgur.com/oP9t4SQ.gif}}
 
 == Fully detailed config
 {{{
@@ -35,3 +39,5 @@ The following list features the item options which are specific to throwable swo
 | {{{boomerang}}} | true/false | The sword will fly back to its thrower whenever hitting an enemy or a block. Otherwise, it gets stuck in a wall just like a throwing axe. |
 | {{{piercing}}} | true/false | The sword can damage multiple ennemies instead of just one. |
 | {{{piercing-multiplier}}} | 1.0 by default | Only takes effect when enabling {{{piercing}}}. Throwing damage decreases with the amount of entities you hit. When set to .9, the damage decrease by 10% for each hit entity. |
+
+[[https://i.imgur.com/U3Q1OgR.gif|https://i.imgur.com/U3Q1OgR.gif]]
