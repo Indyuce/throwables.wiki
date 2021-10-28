@@ -5,6 +5,8 @@ If the axe hits an entity, it will deal some damage and bounce back on it before
 
 Thrown weapons also take into account the **hand (right/left) you used to throw the item**. If you throw an axe using your left hand and go pick it up, you will pick it back up in your left hand.
 
+{{https://i.imgur.com/Dag3wXw.gif|https://i.imgur.com/Dag3wXw.gif}}
+
 == Fully detailed config
 {{{
 THROWABLE_AXE:
