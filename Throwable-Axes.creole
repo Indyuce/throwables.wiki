@@ -38,6 +38,6 @@ The following list features the item options which are specific to throwable axe
 | {{{bounce-back}}} | true/false | The axe bounces back to its thrower when hitting an entity. |
 | {{{loyalty}}} | true/false | The axe is instantly given back to the thrower when hitting an entity. |
 
-{{https://i.imgur.com/FqudfS0.gif|https://i.imgur.com/FqudfS0.gif}}
+{{https://i.imgur.com/yDAcp1r.gif|https://i.imgur.com/yDAcp1r.gif}}
 
 {{https://i.imgur.com/FqudfS0.gif|https://i.imgur.com/FqudfS0.gif}}
