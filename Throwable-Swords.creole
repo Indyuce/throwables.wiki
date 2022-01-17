@@ -38,6 +38,6 @@ The following list features the item options which are specific to throwable swo
 | Item Option | Possible Values | Description |
 | {{{boomerang}}} | true/false | The sword will fly back to its thrower whenever hitting an enemy or a block. Otherwise, it gets stuck in a wall just like a throwing axe. |
 | {{{piercing}}} | true/false | The sword can damage multiple ennemies instead of just one. |
-| {{{piercing-multiplier}}} | 1.0 by default | Only takes effect when enabling {{{piercing}}}. Throwing damage decreases with the amount of entities you hit. When set to .9, the damage decrease by 10% for each hit entity. |
+| {{{piercing-multiplier}}} | 1.0 by default | Only takes effect when enabling {{{piercing}}}. Throwing damage decreases with the amount of entities you hit. When set to .9, the damage decreases by 10% for each hit entity. |
 
 {{https://i.imgur.com/U3Q1OgR.gif|https://i.imgur.com/U3Q1OgR.gif}}
